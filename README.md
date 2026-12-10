@@ -1,6 +1,6 @@
 # Alaa Wael
 
-Computer Science graduate (Intelligent Systems, 2026) building ML systems end to end: the data pipeline, the model, and the app around it. Looking for a junior AI/ML role in Egypt.
+Computer Science graduate (Intelligent Systems, 2026) building ML systems end to end: the data pipeline, the model, and the app around it. Looking for a junior AI/ML roles.
 
 ## Selected work
 
